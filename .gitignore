@@ -1,0 +1,4 @@
+# Release-only public repository. All source files remain local.
+/*
+!/.gitignore
+!/README.md
